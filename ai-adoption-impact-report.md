@@ -393,9 +393,9 @@ minutes: 1
 
 | Перевірка на свіжому клоні | Команда | Проходить |
 | --- | --- | --- |
-| Ручний набір | `pytest tests/manual` | CHAIN_MANUAL |
-| Згенерований набір | `pytest tests/generated` | CHAIN_GEN |
-| Прогін мутантів по закоміченому списку | `python tools/run_mutants.py --set all` | CHAIN_MUT |
+| Ручний набір | `pytest tests/manual` | так (7 passed) |
+| Згенерований набір | `pytest tests/generated` | так (39 passed) |
+| Прогін мутантів по закоміченому списку | `python tools/run_mutants.py --set all` | так (12/12, свіжий клон 18.12.2026) |
 
 **Додатки:** `tests/manual/` · `tests/generated/` · `tests/rewritten/` · `mutants.toml` · `prompts/` · `reports/` · `ai-adoption-impact-report.generic.md`.
 
